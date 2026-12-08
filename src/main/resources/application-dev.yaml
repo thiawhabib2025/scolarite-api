@@ -1,0 +1,11 @@
+
+tests:
+  nbEtudiants: 100
+  tauxHomme: ${taux_homme}
+  taux_sn: ${taux_sn}
+
+scalirite:
+  responsable:
+    prenom: Salif
+    nom: Sène
+    email: ssene@ept.edu.sn

@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: ept-scolarite-api
+  datasource:
+    url: jdbc:mysql://localhost:3306/${DB_NAME:maquette-milia}
+    username: ${DB_USER:root}
+    password: ${DB_PWD}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+  profiles:
+    active:
+      - dev
+
+server:
+  port: 8090
+scalirite:
+  responsable:
+    prenom: Madame
+    nom: Diallo
+    email: mdiallo@ept.edu.sn
+logging:
+  level:
+    root: warn
+    sn:
+      edu:
+        ept: trace
